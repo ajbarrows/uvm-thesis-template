@@ -56,6 +56,10 @@
 \setlength{\topmargin}{0in}
 \setlength{\textwidth}{6in}
 \setlength{\textheight}{8.06in}
+\setlength{\headheight}{14.49998pt}
+\addtolength{\topmargin}{-2.49998pt}
+\pagestyle{fancyplain}
+
 
 % ============================================
 % Type of degree you are receiving
@@ -241,9 +245,31 @@
 
 % publications Environment
 \newcommand\citationheadingpublished{
-    \vskip 5em
-    Material from this \@citationthesistype\ has been published in the following form:\\
-    \vskip 2em
+	Material from this \@citationthesistype\ has been published in the following forms:\\
+	\vskip 2em
+}
+
+\newcommand{\citationheadingaccepted}[2]{
+	Material from this \@citationthesistype\ has been accepted for publication in #1
+	on #2 in the following form:\\
+	\vskip 2em
+}
+
+\newcommand{\citationheadingsubmitted}[2]{
+	Material from this \@citationthesistype\ has been submitted for publication in {#1}
+	on {#2} in the following form:\\
+	\vskip 2em
+}
+
+\newenvironment{citations}{
+	\section*{Citations}
+	\vskip 5em
+    \addcontentsline{toc}{section}{Citations}
+	
+	\begin{singlespace}
+	}{
+	\end{singlespace}
+	 \newpage
 }
 
 % ==========================================
