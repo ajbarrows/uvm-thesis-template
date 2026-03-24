@@ -26,24 +26,23 @@
 \begin{document}
 	
 	\maketitle
-	\pagenumbering{roman}
 
 	\begin{abstract}
 		
 		\vspace{10mm}
-		\include{content/abstract}
+		\input{content/abstract}
 		
 	\end{abstract}
 	
 	\begin{dedication}
 		
-		\flushright{ \include{content/dedication}}
+		\flushright{ \input{content/dedication}}
 		
 	\end{dedication}
 
 	\begin{acknowledgements}
 		
-		\include{content/acknowledgements}
+		\input{content/acknowledgements}
 			
 	\end{acknowledgements}
 		
@@ -60,6 +59,8 @@
 		\newpage
 		
 		\doublespacing
+		
+		\pagenumbering{arabic}
 		
 		\include{content/introduction}
 		\include{content/chapter1}
