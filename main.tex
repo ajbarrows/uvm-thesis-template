@@ -21,7 +21,9 @@ bottom=1in
 \usepackage{uvm-thesis-style}
 \usepackage{cancel}
 \usepackage{float}
-\usepackage{cite}
+
+\usepackage[natbib=true, backend=biber]{biblatex}
+\addbibresource{bibliography.bib}
 \usepackage{url}
 \usepackage{hyperref}
 
@@ -86,8 +88,7 @@ bottom=1in
 		\newpage
 		
 		\setstretch{1.0}
-		\bibliography{bibliography}
-		\bibliographystyle{unsrt}
+		\printbibliography
 		
 		
 		
