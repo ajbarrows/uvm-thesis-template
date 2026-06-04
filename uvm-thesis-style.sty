@@ -12,7 +12,7 @@
 \typeout{Updated 2020 by Samuel Whitmore}
 
 \usepackage{setspace}
-%\usepackage{chicago}  %% This one seems to give parentheses (e.g., "(3)")instead of squares (e.g., "[3]") for citations.  Commented out by Byung on 3/24/2016
+
 \usepackage{fancyhdr}
 \usepackage{ifpdf}
 \usepackage{verbatim}
@@ -25,6 +25,8 @@
 \usepackage{hyperref}
 \usepackage[font={small,it}]{caption}
 \usepackage{titlesec}
+\usepackage[natbib=true, backend=biber]{biblatex}
+\addbibresource{bibliography.bib}
 
 % ============================================
 % some useful definitions --MTG
@@ -59,7 +61,7 @@
 \setlength{\textheight}{8.06in}
 \setlength{\headheight}{14.49998pt}
 \addtolength{\topmargin}{-2.49998pt}
-\pagestyle{fancyplain}
+\pagestyle{plain}
 
 
 % ============================================
@@ -132,7 +134,7 @@
 	\@chair, Chairperson\\
 	\@readerone\\
 	\@readertwo\\
-	\@dean, Dean of Graduate College\\
+	\@dean, Dean of The Graduate College\\
 	\end{flushright}
 
     \newpage
@@ -306,6 +308,15 @@
 {\thesubsection}
 {1em}{}
 
+% ==========================================
+% set up bibliography
+% ==========================================
+\newcommand{\mainbib}{%
+		\setstretch{1.0}
+	 \refstepcounter{chapter}
+	\addcontentsline{toc}{chapter}{\protect\numberline{\thechapter}Bibliography}
+	\printbibliography
+}
 
 % ==============================================================
 % Set up ability to include Python code with syntax highlighting
